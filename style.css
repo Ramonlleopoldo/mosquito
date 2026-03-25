@@ -1,0 +1,83 @@
+/* 1. Melhora o cálculo de tamanhos (inclui borda e padding no width) */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove margens padrão que vêm no body e títulos */
+body, h1, h2, h3, h4, p, figure, blockquote, dl, dd {
+  margin: 0;
+}
+
+/* 3. Garante que o body ocupe a altura toda e tenha um espaçamento de linha bom */
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased; /* Deixa as fontes mais nítidas no Mac/iOS */
+}
+
+/* 4. Evita que imagens fiquem maiores que o container e remove espaços extras abaixo delas */
+img, picture {
+  max-width: 100%;
+  display: block;
+}
+li{
+  list-style: none;
+}
+a{
+  text-decoration: none;
+  
+}
+
+/* 5. Faz com que formulários herdem a fonte do site (eles não fazem isso por padrão!) */
+input, button, textarea, select {
+  font: inherit;
+}
+
+:root {
+  /* Cores Principais (Brand Colors) */
+  --primary-color: #1E324A;
+  --secondary-color: #F57B1B;
+  ---tertiary-color: ##3D8A86;
+}
+body{
+  font-family: "open sans condensed", sans-serif;
+}
+a{
+  display: inline-block;
+}
+.bg-header{
+  background-color: var(--primary-color);
+  margin: 0 auto;
+}
+header { 
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+}
+.logo{
+
+}
+.header-numero{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  font-weight: 800;
+}
+.header-numero a{
+  color: var(--secondary-color);
+  padding: 10px;
+}
+nav ol{
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+nav ol a{
+  margin-bottom: 30px;
+  color: #fff;
+  padding: 20px;
+}
